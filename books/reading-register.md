@@ -1,0 +1,15 @@
+# Books and reading register
+Current 2026-12-28. Links locate materials; this is not a claim to possess or have reread complete books. Copyrighted materials are linked, not republished. Preserve exact editions and assigned coverage.
+ 
+| Work | Source | Recorded coverage / outstanding |
+|---|---|---|
+| Shakespeare, Hamlet | https://www.folger.edu/explore/shakespeares-works/hamlet/read/1/2/ | Retrospective preparatory exercise Act I scene II; full play not established |
+| Austen, Northanger Abbey | https://www.gutenberg.org/files/121/121-h/121-h.htm | Selected I–VII; VIII reported in chat, needs verification; finish Volume I continuously |
+| Paley, Natural Theology, 1809 | https://darwin-online.org.uk/content/contentblock?basepage=1&hitpage=399&itemID=A142&viewtype=text | I–II pp. 1–17 recorded reviewed |
+| Roger White, The Argument from Cosmological Fine-Tuning | https://courses.edx.org/c4x/MITx/24.00x/asset/WhiteFineTuning.pdf | Nine-page assigned text recorded reviewed Dec 27; original link failed |
+| James H. Sweet, Is History History? | https://www.historians.org/perspectives-article/is-history-history-identity-politics-and-teleologies-of-the-present-september-2022/ | Body reviewed; apology and counterpoint outstanding |
+| Adichie, The Danger of a Single Story | https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story?view=transcript | Description/excerpts only; full talk/transcript outstanding |
+| Gaddis | See official history reading schedule linked in current-position.md | pp. 1–52 outstanding; verify edition |
+| Bell, Wineburg, Lepore | Same schedule | Outstanding; verify exact titles |
+ 
+Supplementary guides and historical locators: [inventory](../inventory/resources.md), [Volume I](../notebooks/volume-01.md). Future course readings (Scott, Shelley, Melville, Flaubert, Chopin, Woolf, MacLeod) are not yet started; exact assigned titles to be taken from official syllabus rather than inferred.
