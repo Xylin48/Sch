@@ -1,0 +1,11 @@
+# Reading Fiction — chapters VIII–IX
+2026-12-28. Primary text: https://www.gutenberg.org/files/121/121-h/121-h.htm . Continuous coverage VIII–IX (retrieved lines 449–621; chapter X begins 622). Earlier provisional VIII note retained; its three main observations are confirmed, including the speakers in the concluding misunderstanding.
+ 
+## VIII
+Isabella's promise to wait lasts three minutes. Catherine's prior engagement prevents her accepting Tilney's invitation. The narrator juxtaposes social appearances with actual circumstances and parodies exaggerated heroic distress. Catherine infers the woman is Tilney's sister using prior conversation and observed behavior; the subsequent introduction corroborates her inference. This is not a guarantee that ordinary expectations are always reliable. It illustrates how a reasonable hypothesis can be tested. Isabella later appropriates Catherine's qualified response to support her own argument. Mrs. Allen correctly detects Mrs. Thorpe's mistaken referent, complicating any blanket judgment that Mrs. Allen lacks understanding.
+ 
+## IX
+The narrative converts apparent romantic misery into hunger, sleep and recovery. Thorpe presents a casual discussion as a firm appointment, and Catherine's silent request for guidance goes unnoticed. His boasting about the horse invites a causal inference that the uneventful start does not establish: its calmness may not be due to his skill. When Catherine asks about the other carriage, his assessment changes from extremely unsafe to safe enough. She weighs his behavior and relationship to the occupants against his unreliable testimony. This is a reasonable inference about his belief, not an engineering inspection of the carriage. Her growing doubt about his charm challenges the endorsement of people she trusts. Mrs. Allen remembers clothing and wealth but misses details Catherine needs; information can be abundant and irrelevant to a question.
+ 
+## Developing thesis
+Austen is not merely contrasting ignorance with intelligence. Characters show uneven competence, different priorities and different standards for evidence. The contrast between Catherine's judgment and the narrator's expectations about heroines makes this development visible. Next: chapter X, then finish Volume I, closing earlier coverage gaps. No essay submission or exam.
