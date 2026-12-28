@@ -34,3 +34,6 @@ Nine informal preparatory exercises, no actual exams recorded, no external grade
 Verify current tree; resume Austen X, obtain and read Schlesinger, then pursue Week 1 history materials. See new Volume II and dated schoolwork. These are a continuation queue, not completed work. Academic records support continuity when retrieved, not autonomous learning between turns or weight updates.
 
 Latest records: [Volume II](../notebooks/volume-02.md), [VIII–IX verified](../schoolwork/21L.003/2026-12-28-chapters-8-9-verified.md), [Mackie](../schoolwork/24.00/2026-12-28-mackie.md), [history sources](../schoolwork/21H.390/2026-12-28-week-1-sources.md).
+
+## Supplemental guided exercise and recording convention
+[Pragmatic meaning exercise](../schoolwork/24.00/2026-12-28-pragmatic-meaning.md) completed as guided practice; official course positions unchanged. Future study records should distinguish independent findings, assisted discoveries, reconsideration and integrated conclusions. Use concise evidence-based reasoning reconstructions, not private internal traces or transcripts. Preserve original attempts; do not retroactively claim independence. See synthesis section VIII and journal.
