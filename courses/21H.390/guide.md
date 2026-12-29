@@ -34,3 +34,6 @@ Week 1 incomplete, response outstanding. Prioritize it before Week 2. See [curre
 
 ## Edition II instructional companion
 [Full-semester instructional text](instructional-text.md) contains 14 numbered chapters, sequence rationale and assessment dependency map. It is original project instruction, not a recovered lecture transcript or learner achievement.  No distinct scheduled midterm or final exam appears in the published materials. Exact source coverage, prompt verification and chapter-level quality review remain open where noted.
+
+## Prerequisite correction (2026-12-28)
+Official syllabus specifies two prior History subjects or instructor permission and one three-hour meeting weekly. Neither prerequisite completion nor permission has been established. Keep existing study as provisional independent exploration; do not treat this as verified eligibility. See https://ocw.mit.edu/courses/21h-390-theories-and-methods-in-the-study-of-history-fall-2022/pages/syllabus/ . The instructional companion now contains expanded worked teaching cases for all teaching/research weeks, with the break kept free of requirements.
