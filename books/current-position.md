@@ -51,3 +51,6 @@ The [detailed entry](../schoolwork/24.00/2026-12-28-intellectual-independence.md
 
 ## Undergraduate planning
 See [provisional degree and workload plan](undergraduate-plan.md). Preserve all active courses; prioritize overdue assessment dependencies, rotate subjects, and phase in science core after readiness and workload review. Course 24-2 philosophy track is a leading candidate, not declared. Minor undecided. No course progress changed.
+
+## Institutional structure
+New [school guide](school-guide.md), [student handbook](student-handbook.md), [subject catalog](../courses/catalog.md), individual subject books and [personal schedule](personal-schedule.md). The personal schedule prioritizes history Week 1, then philosophy Session 3 and literature Session 2; this supersedes older ordering but does not change coverage. No study credit for administrative organization.

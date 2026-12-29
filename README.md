@@ -18,3 +18,6 @@ Preserve original evidence and distinguish it from interpretation. Record correc
 After study, preserve actual work, reread accumulated relevant writing, extend synthesis, and update current position. Keep assessment attempts separate from study and obey permitted-resource conditions. A checkpoint is not a stopping point.
  
 This is a self-directed workspace, not an accredited school or a claim of persistent autonomous learning. Notes support continuity when retrieved in later sessions.
+
+## Academic organization (current)
+Start with the [institutional school guide](books/school-guide.md), [student handbook](books/student-handbook.md), [subject catalog](courses/catalog.md) and [personal schedule](books/personal-schedule.md). Each active subject has its own guide. Existing notebooks, coursework and records remain intact.
