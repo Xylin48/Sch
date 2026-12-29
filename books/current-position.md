@@ -69,3 +69,6 @@ Reopened official reading schedules for all three subjects, literature syllabus,
 
 ## Literature and philosophy instructional expansion
 Expanded all 26 Reading Fiction sessions and all 25 Problems of Philosophy sessions with distinct worked teaching cases, deeper conceptual explanation, independent exercises and lesson-specific readiness criteria. Original sequence and assessment maps retained. Together with history, all three instructional books have received a second depth pass. Next reconcile exact reading editions, assigned prompts, official lecture materials and prerequisites; chapter-level educational completeness remains subject to audit. No student progress advanced.
+
+## External source reconciliation pass
+Verified Scott title against matching publisher ISBN and Edinburgh archive, corrected literature guide and instructional chapter, recorded Flaubert translation and edition rules. Verified philosophy handout index and mapped all 22 handouts to correct sessions, noting three sessions without separate entries; verified detailed reading entries S1–16 and paper guidelines. Verified history assignment descriptions. Remaining: literature prompt PDFs, philosophy four prompt pages and individual handouts, detailed later reading entries and full educational quality audit. No learner progress advanced.

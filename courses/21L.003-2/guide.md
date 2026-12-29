@@ -13,7 +13,7 @@ Study narrative construction, literary response, close reading, interpretation a
 | 3 | Austen, volume II | Test developing interpretations |
 | 4 | Austen, whole novel | Integrate the argument |
 | 5 | Workshop | Draft and critique |
-| 6–7 | Scott, The Highland Window (as listed by OCW) | Narrative framing and historical context |
+| 6–7 | Scott, The Highland Widow (OCW title typo) | Narrative framing and historical context |
 | 8 | Workshop | Revise with evidence |
 | 9–11 | Shelley, Frankenstein | Narrative perspective and responsibility |
 | 12 | Melville, Typee, chapters 1–18 | Narration and representation |
@@ -37,3 +37,8 @@ Session 2 open: VIII–XI recorded as continuous; I–VII gaps remain; next XII.
 
 ## Edition II instructional companion
 [Full-semester instructional text](instructional-text.md) contains 26 numbered chapters, sequence rationale and assessment dependency map. It is original project instruction, not a recovered lecture transcript or learner achievement. The official syllabus confirms essays due S6, S9, S15, S20 and S26; revision S12 and portfolio S26. No distinct scheduled midterm or final exam appears in the published materials. Exact source coverage, prompt verification and chapter-level quality review remain open where noted.
+
+## Verified edition and resource register — 2026-12-28
+Source: [MIT required texts and readings](https://ocw.mit.edu/courses/21l-003-2-reading-fiction-fall-2006/pages/readings/). Any edition permitted for Austen, Shelley, Melville, Chopin, Woolf and MacLeod. Scott: Chronicles of the Canongate, Penguin Classics 2003, ISBN 9780140439892. The matching [publisher record](https://www.penguin.co.uk/books/34651/chronicles-of-the-canongate-by-walter-scott-ed-claire-lamont/9780140439892) and [Edinburgh Scott archive](https://www.walterscott.lib.ed.ac.uk/works/novels/widow.html) identify The Highland Widow; OCW's Window spelling is a bibliographic error. Flaubert: Three Tales, Roger Whitehouse translation, Penguin 2005, ISBN 9780140448009; A Simple Heart is also known as A Simple Soul. A different translation must be identified rather than silently equated with Whitehouse's wording. OCW's Shelley and Melville e-text links share the same link target in the rendered index; independently verify title and edition of each retrieved text. 
+
+[Official assignment index](https://ocw.mit.edu/courses/21l-003-2-reading-fiction-fall-2006/pages/assignments/) confirms five individual prompt PDFs and a final portfolio prefaced by a 1–2 page reflection on changes in reading and writing. The reflection should use evidence of changes in interpretation, contextualization, handling passages and organization. Individual prompt PDFs have not yet been inspected in this pass; no prompt reconstruction or answer is asserted. Use the exact PDF linked by the corresponding essay row before starting each assignment.
