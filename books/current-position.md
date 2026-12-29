@@ -42,3 +42,6 @@ Latest records: [Volume II](../notebooks/volume-02.md), [VIII–IX verified](../
 The pragmatic meaning exercise now includes a self-contained extended study following the preserved original entry. Future notes should retain the question, relevant definitions, independent findings, assisted discoveries, explicit assumptions, alternative interpretations, examples and counterexamples, revision, cross-disciplinary connections, unresolved questions and exact evidence/assessment status. Write for later recovery without assuming the original conversational context will be available. Summaries are navigation aids, not substitutes for full notes. Preserve previous versions. Official course queue unchanged.
 
 Latest literature entry: [X–XI](../schoolwork/21L.003/2026-12-28-chapters-10-11.md). Philosophy and history queues unchanged.
+
+## Homework assistance clarification
+Legitimate guidance is not restricted to assignments explicitly requiring peers. Consult each assignment's actual rules; seek targeted assistance where permitted and preserve attribution and original work. Distinguish supplied premises, guided discoveries and independently developed inferences. See [extended exercise](../schoolwork/24.00/2026-12-28-intellectual-independence.md). No official course position changed.
