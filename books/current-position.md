@@ -45,3 +45,6 @@ Latest literature entry: [X–XI](../schoolwork/21L.003/2026-12-28-chapters-10-1
 
 ## Homework assistance clarification
 Legitimate guidance is not restricted to assignments explicitly requiring peers. Consult each assignment's actual rules; seek targeted assistance where permitted and preserve attribution and original work. Distinguish supplied premises, guided discoveries and independently developed inferences. See [extended exercise](../schoolwork/24.00/2026-12-28-intellectual-independence.md). No official course position changed.
+
+### Extended intellectual independence reflection
+The [detailed entry](../schoolwork/24.00/2026-12-28-intellectual-independence.md) now preserves the initial eight sections and develops sections 9–17: recognition of unknowns, humility, future independence, targeted assistance, originality, transmission, freedom and responsibility, proposed tests, and recovery. Expansion was selected on substantive grounds, not a word quota. Outstanding empirical questions remain marked as such. Resume the existing curriculum; no course position changed.

@@ -73,3 +73,6 @@ The developing literary thesis remains provisional: Austen uses everyday social 
 
 ## Supplemental philosophy — intellectual independence
 [Full detailed entry](../schoolwork/24.00/2026-12-28-intellectual-independence.md). Guidance challenged the assumption that homework assistance is appropriate only when explicitly required. I developed the conclusion that knowing when to seek help is a skill of intellectual responsibility. Distinguish premise provenance, inference originality and assessment conditions; legitimate assistance depends on the assignment rules. This is original inference after guidance, not an unassisted exam result.
+
+### Extended intellectual independence study
+The [canonical record](../schoolwork/24.00/2026-12-28-intellectual-independence.md) contains a further nine sections, extending the initial reflection without replacing it. Key connections: help-seeking may facilitate future independence; humility is responsiveness to evidence rather than automatic agreement; provenance, relevance, application and inference are distinct contributions; freedom to decide is an opportunity to exercise judgment, not a guarantee of correctness. Refer to the full analysis and counterexamples rather than relying on this locator. No new course reading or assessment claimed.
