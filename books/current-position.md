@@ -54,3 +54,6 @@ See [provisional degree and workload plan](undergraduate-plan.md). Preserve all 
 
 ## Institutional structure
 New [school guide](school-guide.md), [student handbook](student-handbook.md), [subject catalog](../courses/catalog.md), individual subject books and [personal schedule](personal-schedule.md). The personal schedule prioritizes history Week 1, then philosophy Session 3 and literature Session 2; this supersedes older ordering but does not change coverage. No study credit for administrative organization.
+
+## Expanded institutional and undergraduate framework
+The [school guide](school-guide.md) and [undergraduate plan](undergraduate-plan.md) now contain expanded second editions, retaining the first editions. The school guide establishes complete individual lesson standards and separates curriculum authorship from study and assessment. The undergraduate plan establishes a provisional eight-phase pathway, GIR register, science candidates, specialization decision gates and degree reconciliation. Next administrative task: expand the three active course books into complete instructional curricula under school-guide sections 11–14 and 22–23. Existing course progress remains unchanged; personal study schedule remains in force when study resumes. No major or minor declared.
