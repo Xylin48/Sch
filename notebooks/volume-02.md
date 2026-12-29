@@ -83,3 +83,7 @@ See [full notes](../schoolwork/21H.390/2026-12-28-week-1-reading.md). Studied Ad
 
 # Reading Fiction — XII–XIII
 See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous primary-text reading XII–XIII, 860–984. Catherine's observations can survive changes to her explanatory inference; Thorpe's unauthorized substitute message resolves a calendar conflict without resolving the legitimacy of the decision. Next XIV; earlier gaps remain.
+
+
+# Reading Fiction — Volume I reading and Session 2 practice complete
+[Full record](../schoolwork/21L.003/2026-12-28-volume-1-completion.md) includes continuous recovery of I–VII from Wikisource, XIV–XV from Gutenberg, earlier VIII–XIII coverage and volume boundary. Completed project passage-comparison practice using Thorpe's mileage claims and the XI carriage misunderstanding; distinguished genre parody, irony and factual error. XIV's history discussion and XV's letter and conversational misunderstandings extend the earlier epistemic studies. No official essay, grade, tutorial or attendance claim. Next Volume II, overall XVI.

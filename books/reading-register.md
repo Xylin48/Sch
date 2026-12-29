@@ -18,3 +18,13 @@ Supplementary guides and historical locators: [inventory](../inventory/resources
 | Schlesinger, The Problem of Evil and the Problem of Suffering | Official philosophy reading list | pp. 244–247 outstanding |
 
 Exact history titles: see [source reconciliation](../schoolwork/21H.390/2026-12-28-week-1-sources.md).
+
+
+## Current coverage addendum — 2026-12-28 (supersedes older coverage rows)
+| Work | Actual coverage |
+|---|---|
+| Austen, Northanger Abbey | Volume I I–XV read across dated records; I–VII recovered using 1818 Wikisource transcription; VIII–XV Gutenberg. [Completion and practice](../schoolwork/21L.003/2026-12-28-volume-1-completion.md). Next Volume II overall XVI. |
+| Adichie | Continuous third-party transcript studied, not video attendance. |
+| Bell, Wineburg, Lepore | Bell publisher text, Wineburg article body, indexed official-linked Lepore handout text studied; precise access limits in [history notes](../schoolwork/21H.390/2026-12-28-week-1-reading.md). |
+| Gaddis | Assigned 2004 pp. 1–52 outstanding; library/publisher catalog routes do not establish access. |
+| Schlesinger | Assigned 244–247 outstanding; citation retrieved, no complete text. |
