@@ -49,7 +49,7 @@ An ordinary university workload cannot be equated with chat runtime. Use the fol
 | Saturday | Flexible research, reading recovery, writing tutorials, presentations (up to 180 min) | Optional study if useful | Preserve drafts and independent attempts |
 | Sunday | Rest; no required new work | Optional brief scheduling review | Resume unfinished obligations on next available cycle |
 
-The suggested allocation is about 26 hours of class/study activity plus up to three hours of flexible Saturday work, not a minimum quota. Split work into manageable reading spans, take breaks between blocks, and adjust based on actual material rather than racing against the clock. Dense assigned books and major essays may require extra weeks. In essay weeks, prioritize draft, feedback, revision and exact due-point submission over optional reading; never substitute summaries for required texts. Reserve research time from Week 3 onward. Do not interrupt a productive block solely to report progress.
+The suggested allocation is 20.5 hours of scheduled weekday class/study activity plus up to three hours of flexible Saturday work, not a minimum quota. Split work into manageable reading spans, take breaks between blocks, and adjust based on actual material rather than racing against the clock. Dense assigned books and major essays may require extra weeks. In essay weeks, prioritize draft, feedback, revision and exact due-point submission over optional reading; never substitute summaries for required texts. Reserve research time from Week 3 onward. Do not interrupt a productive block solely to report progress.
 
 ## 3. Entry recovery — first action before advancing
 Continue existing work, not a restart.
