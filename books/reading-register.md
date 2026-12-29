@@ -40,3 +40,7 @@ The Highland Widow, public-domain Gutenberg ebook 1828, frame ending and chapter
 
 ## Scott tale completed
 The Highland Widow, all I–V in Gutenberg ebook 1828; III–V 1132–1501 and following framing discussion 1505–1529. [Completion and practice](../schoolwork/21L.003/2026-12-28-highland-widow-completion.md); Penguin 2003 editorial material not accessed. Next essay workshop.
+
+
+## Shelley begun
+Frankenstein, original 1818 edition, Gutenberg 41445. Preface, Letters I–IV, Volume I I–II read, lines 60–316. [Study record](../schoolwork/21L.003/2026-12-28-frankenstein-opening.md). Next III. Scott essay 2 submitted to project; history/philosophy access status unchanged.

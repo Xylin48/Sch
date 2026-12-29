@@ -99,3 +99,7 @@ See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous
 
 # Scott — complete reading and Sessions 6–7
 [Reading and practice](../schoolwork/21L.003/2026-12-28-highland-widow-completion.md) completes III–V, lines 1132–1501, and examines the closing frame. Distinguish learned moral judgments from moral justification, changed conditions from inevitability, forgiveness from agreement, and testimony from verified fact. [Essay 2 initial draft](../schoolwork/21L.003/2026-12-28-essay-2-initial-draft.md) addresses the official option 4; S8 workshop and S9 submission outstanding.
+
+
+# Essay 2 workshop and Shelley opening
+[Workshop](../schoolwork/21L.003/2026-12-28-essay-2-workshop.md) and [submission](../homework/21L.003-2/essay-2.md) refine the Scott argument around the prompt's wording and historically grounded grievance. [Opening study of Frankenstein](../schoolwork/21L.003/2026-12-28-frankenstein-opening.md) covers preface, four letters, and Volume I I–II of 1818 edition. Correction requires an intelligible replacement, not just a verdict against an earlier framework. Next chapter III.
