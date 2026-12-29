@@ -28,3 +28,7 @@ Exact history titles: see [source reconciliation](../schoolwork/21H.390/2026-12-
 | Bell, Wineburg, Lepore | Bell publisher text, Wineburg article body, indexed official-linked Lepore handout text studied; precise access limits in [history notes](../schoolwork/21H.390/2026-12-28-week-1-reading.md). |
 | Gaddis | Assigned 2004 pp. 1–52 outstanding; library/publisher catalog routes do not establish access. |
 | Schlesinger | Assigned 244–247 outstanding; citation retrieved, no complete text. |
+
+
+## Latest Austen coverage — 2026-12-28
+All 31 chapters of Northanger Abbey are now recorded read. [Volume II XVI–XXXI and S3–4 practice](../schoolwork/21L.003/2026-12-28-volume-2-and-synthesis.md) supersedes the previous continuation position; [Essay 1 initial draft](../schoolwork/21L.003/2026-12-28-essay-1-initial-draft.md) is not yet submitted. Gaddis and Schlesinger remain outstanding.

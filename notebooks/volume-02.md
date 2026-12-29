@@ -87,3 +87,7 @@ See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous
 
 # Reading Fiction — Volume I reading and Session 2 practice complete
 [Full record](../schoolwork/21L.003/2026-12-28-volume-1-completion.md) includes continuous recovery of I–VII from Wikisource, XIV–XV from Gutenberg, earlier VIII–XIII coverage and volume boundary. Completed project passage-comparison practice using Thorpe's mileage claims and the XI carriage misunderstanding; distinguished genre parody, irony and factual error. XIV's history discussion and XV's letter and conversational misunderstandings extend the earlier epistemic studies. No official essay, grade, tutorial or attendance claim. Next Volume II, overall XVI.
+
+
+# Reading Fiction — Volume II, S3 and S4
+[Full reading and practice record](../schoolwork/21L.003/2026-12-28-volume-2-and-synthesis.md). Completed overall XVI–XXXI from Gutenberg, lines 1163–2060. S3 practice distinguishes a corrected specific suspicion from warranted criticism of actual behavior; S4 compares competing theses and selects the account of language, sincerity and narrative form. [Initial Essay 1 draft](../schoolwork/21L.003/2026-12-28-essay-1-initial-draft.md) is preserved; workshop, formatting, tutorial status and submission remain distinct.
