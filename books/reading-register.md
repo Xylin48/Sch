@@ -36,3 +36,7 @@ All 31 chapters of Northanger Abbey are now recorded read. [Volume II XVI–XXXI
 
 ## Scott continuation
 The Highland Widow, public-domain Gutenberg ebook 1828, frame ending and chapters I–II (lines 951–974, 977–1131) read. [Detailed reading record](../schoolwork/21L.003/2026-12-28-highland-widow-1-2.md). Chapters III–V and S6 practice outstanding; specified Penguin edition editorial apparatus not accessed.
+
+
+## Scott tale completed
+The Highland Widow, all I–V in Gutenberg ebook 1828; III–V 1132–1501 and following framing discussion 1505–1529. [Completion and practice](../schoolwork/21L.003/2026-12-28-highland-widow-completion.md); Penguin 2003 editorial material not accessed. Next essay workshop.

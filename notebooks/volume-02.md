@@ -95,3 +95,7 @@ See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous
 
 # Essay 1 workshop and Scott opening
 [Workshop](../schoolwork/21L.003/2026-12-28-essay-1-workshop.md) and [project submission](../homework/21L.003-2/essay-1.md) preserve the initial draft, revision evidence and limits. Added Mrs. Allen's sincere but ineffective speech as a contrast with strategic deception; clarified the final scene's indirect narration. [Scott notes](../schoolwork/21L.003/2026-12-28-highland-widow-1-2.md) distinguish the layered transmission of a story from authentication of its contents, and inherited expectations from current circumstances. Read I–II, next III.
+
+
+# Scott — complete reading and Sessions 6–7
+[Reading and practice](../schoolwork/21L.003/2026-12-28-highland-widow-completion.md) completes III–V, lines 1132–1501, and examines the closing frame. Distinguish learned moral judgments from moral justification, changed conditions from inevitability, forgiveness from agreement, and testimony from verified fact. [Essay 2 initial draft](../schoolwork/21L.003/2026-12-28-essay-2-initial-draft.md) addresses the official option 4; S8 workshop and S9 submission outstanding.
