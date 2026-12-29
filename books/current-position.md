@@ -10,7 +10,7 @@ Updated 2026-12-28. This is the authoritative current navigation record, not a r
 ## Course positions
 ### 21L.003-2 Reading Fiction, Fall 2006
 [Official readings](https://ocw.mit.edu/courses/21l-003-2-reading-fiction-fall-2006/pages/readings/) · [Primary text](https://www.gutenberg.org/files/121/121-h/121-h.htm).
-Session 1 orientation recorded. Session 2 Volume I of Northanger Abbey remains open. Selected early passages I–VI and VI–VII are documented in the original notebook and Dec 26 schoolwork; continuous coverage not established. Dec 28 subsequent reading verified VIII and IX continuously from the primary text. See dated verified schoolwork; provisional note remains historical. Next X onward through assigned volume, revisiting gaps in I–VII before closing the unit. Working thesis: literary conventions shape social interpretation; test against counterexamples. No official assignment submission or grade.
+Session 1 orientation recorded. Session 2 Volume I of Northanger Abbey remains open. Selected early passages I–VI and VI–VII are documented in the original notebook and Dec 26 schoolwork; continuous coverage not established. Dec 28 subsequent reading verified VIII and IX continuously from the primary text. See dated verified schoolwork; provisional note remains historical. Chapters X–XI subsequently read continuously; next XII onward through assigned volume, revisiting gaps in I–VII before closing the unit. Working thesis: literary conventions shape social interpretation; test against counterexamples. No official assignment submission or grade.
 
 ### 24.00 Problems of Philosophy, Fall 2019
 [Calendar](https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/calendar/) · [Readings](https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/readings/).
@@ -31,7 +31,7 @@ Week 1 open. Sweet article body recorded reviewed; apology and assigned counterp
 Nine informal preparatory exercises, no actual exams recorded, no external grades or accredited enrollment. Closed-book conditions forbid retrieval of notes, answers and outside assistance during the assessment; preserve original attempt before feedback. See assessment ledger.
  
 ## First action on return
-Verify current tree; resume Austen X, obtain and read Schlesinger, then pursue Week 1 history materials. See new Volume II and dated schoolwork. These are a continuation queue, not completed work. Academic records support continuity when retrieved, not autonomous learning between turns or weight updates.
+Verify current tree; resume Austen XII, obtain and read Schlesinger, then pursue Week 1 history materials. See new Volume II and dated schoolwork. These are a continuation queue, not completed work. Academic records support continuity when retrieved, not autonomous learning between turns or weight updates.
 
 Latest records: [Volume II](../notebooks/volume-02.md), [VIII–IX verified](../schoolwork/21L.003/2026-12-28-chapters-8-9-verified.md), [Mackie](../schoolwork/24.00/2026-12-28-mackie.md), [history sources](../schoolwork/21H.390/2026-12-28-week-1-sources.md).
 
@@ -40,3 +40,5 @@ Latest records: [Volume II](../notebooks/volume-02.md), [VIII–IX verified](../
 
 ### Notebook completeness convention
 The pragmatic meaning exercise now includes a self-contained extended study following the preserved original entry. Future notes should retain the question, relevant definitions, independent findings, assisted discoveries, explicit assumptions, alternative interpretations, examples and counterexamples, revision, cross-disciplinary connections, unresolved questions and exact evidence/assessment status. Write for later recovery without assuming the original conversational context will be available. Summaries are navigation aids, not substitutes for full notes. Preserve previous versions. Official course queue unchanged.
+
+Latest literature entry: [X–XI](../schoolwork/21L.003/2026-12-28-chapters-10-11.md). Philosophy and history queues unchanged.

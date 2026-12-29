@@ -4,7 +4,7 @@ Current 2026-12-28. Links locate materials; this is not a claim to possess or ha
 | Work | Source | Recorded coverage / outstanding |
 |---|---|---|
 | Shakespeare, Hamlet | https://www.folger.edu/explore/shakespeares-works/hamlet/read/1/2/ | Retrospective preparatory exercise Act I scene II; full play not established |
-| Austen, Northanger Abbey | https://www.gutenberg.org/files/121/121-h/121-h.htm | Selected I–VII; VIII–IX verified continuously Dec 28; next X, close earlier gaps |
+| Austen, Northanger Abbey | https://www.gutenberg.org/files/121/121-h/121-h.htm | Selected I–VII; VIII–XI verified continuously Dec 28; next XII, close earlier gaps |
 | Paley, Natural Theology, 1809 | https://darwin-online.org.uk/content/contentblock?basepage=1&hitpage=399&itemID=A142&viewtype=text | I–II pp. 1–17 recorded reviewed |
 | Roger White, The Argument from Cosmological Fine-Tuning | https://courses.edx.org/c4x/MITx/24.00x/asset/WhiteFineTuning.pdf | Nine-page assigned text recorded reviewed Dec 27; original link failed |
 | James H. Sweet, Is History History? | https://www.historians.org/perspectives-article/is-history-history-identity-politics-and-teleologies-of-the-present-september-2022/ | Body reviewed; apology and counterpoint outstanding |
