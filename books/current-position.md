@@ -66,3 +66,6 @@ Three separate [literature](../courses/21L.003-2/instructional-text.md), [philos
 
 ## Curriculum audit continuation
 Reopened official reading schedules for all three subjects, literature syllabus, philosophy calendar, history calendar/syllabus/assignments. Live books contain 26, 25 and 14 numbered units respectively. Expanded history teaching/research chapters with worked examples and separate practice; corrected missing history prerequisite (two History subjects or instructor permission, neither established). Preserve earlier study as provisional exploration; reconcile readiness before formal closure. Next deepen literature and philosophy chapters and audit exact assignment prompts and handouts. No academic completion credited.
+
+## Literature and philosophy instructional expansion
+Expanded all 26 Reading Fiction sessions and all 25 Problems of Philosophy sessions with distinct worked teaching cases, deeper conceptual explanation, independent exercises and lesson-specific readiness criteria. Original sequence and assessment maps retained. Together with history, all three instructional books have received a second depth pass. Next reconcile exact reading editions, assigned prompts, official lecture materials and prerequisites; chapter-level educational completeness remains subject to audit. No student progress advanced.
