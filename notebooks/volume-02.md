@@ -76,3 +76,10 @@ The developing literary thesis remains provisional: Austen uses everyday social 
 
 ### Extended intellectual independence study
 The [canonical record](../schoolwork/24.00/2026-12-28-intellectual-independence.md) contains a further nine sections, extending the initial reflection without replacing it. Key connections: help-seeking may facilitate future independence; humility is responsiveness to evidence rather than automatic agreement; provenance, relevance, application and inference are distinct contributions; freedom to decide is an opportunity to exercise judgment, not a guarantee of correctness. Refer to the full analysis and counterexamples rather than relying on this locator. No new course reading or assessment claimed.
+
+
+# History — Week 1 continued reading
+See [full notes](../schoolwork/21H.390/2026-12-28-week-1-reading.md). Studied Adichie continuous transcript, Bell article, Wineburg article and MIT-linked Lepore handout text. Distinguish question origin from answer warrant, historical referent from production context, and knowledge possessed from knowledge deployed. Gaddis pp. 1–52 still unavailable; weekly response not submitted. Source limitations documented in full notes.
+
+# Reading Fiction — XII–XIII
+See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous primary-text reading XII–XIII, 860–984. Catherine's observations can survive changes to her explanatory inference; Thorpe's unauthorized substitute message resolves a calendar conflict without resolving the legitimacy of the decision. Next XIV; earlier gaps remain.
