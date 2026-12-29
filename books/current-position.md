@@ -60,3 +60,6 @@ The [school guide](school-guide.md) and [undergraduate plan](undergraduate-plan.
 
 ## Student handbook Edition II
 The expanded [student handbook](student-handbook.md) establishes learner-facing study procedures, preparation, participation, assistance, assignments, examinations, error correction, notes, scheduling and recovery. The next administrative task is the separate instructional curriculum books. No coursework advanced.
+
+## Semester instructional development
+Three separate [literature](../courses/21L.003-2/instructional-text.md), [philosophy](../courses/24.00/instructional-text.md) and [history](../courses/21H.390/instructional-text.md) instructional texts now cover all 65 numbered sessions/weeks with assessment maps and original instruction. This is a first full-sequence instructional draft, not confirmation that every chapter satisfies the school guide's depth and source-verification requirements. Literature dates reconciled from official syllabus. No learner progress changed. Next: chapter-level quality/source review and actual study under the personal schedule.

@@ -199,3 +199,6 @@ Official indexed descriptions retrieved 2026-12-28:
 - [Registrar grading policies](https://registrar.mit.edu/classes-grades-evaluations/grades/grading-policies)
 
 The retrieved descriptions support the broad framework and candidate planning; they do not constitute a complete line-by-line audit of every current degree or minor rule. Exact mapping remains deliberately unresolved where evidence is insufficient. The proposed phases and project rules are original planning decisions.
+
+## Stage versus course level clarification
+The three currently active archived subjects constitute an initial study phase using one-semester courses, not a complete freshman year. Freshman status is a position in the overall pathway, not a rule limiting subjects to a particular nominal year. Select subjects based on verified prerequisites, readiness, workload and degree requirements. Advanced coursework may be appropriate when those conditions are met; no prerequisite exemption is assumed. Continue toward graduation-level portfolio reconciliation rather than a rigid age/year classification.

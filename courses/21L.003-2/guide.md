@@ -34,3 +34,6 @@ Five essays: Austen 3 pages; Scott 3; Shelley or Melville 4; Flaubert or Chopin 
 
 ## Current position
 Session 2 open: VIII–XI recorded as continuous; I–VII gaps remain; next XII. No essay submitted. See [current position](../../books/current-position.md) and [schoolwork](../../schoolwork/21L.003/). Do not close Session 2 until all volume I coverage is reconciled. Course closure requires all readings, essays, revision, portfolio and documented status of discussion, quiz and presentation obligations.
+
+## Edition II instructional companion
+[Full-semester instructional text](instructional-text.md) contains 26 numbered chapters, sequence rationale and assessment dependency map. It is original project instruction, not a recovered lecture transcript or learner achievement. The official syllabus confirms essays due S6, S9, S15, S20 and S26; revision S12 and portfolio S26. No distinct scheduled midterm or final exam appears in the published materials. Exact source coverage, prompt verification and chapter-level quality review remain open where noted.

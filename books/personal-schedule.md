@@ -19,3 +19,6 @@ Use the individual guides as authoritative locators. Never synchronize different
 
 ## Status
 This schedule was written from available course information, not copied from an internal dean's record. No course work completed by creating it. See [current position](current-position.md) for evidence and [school guide](school-guide.md) for overall rules.
+
+## Reconciled literature dates
+Official syllabus confirms essay 1 S6, essay 2 S9, revision S12, essay 3 S15, essay 4 S20, essay 5 and portfolio S26. Literature and philosophy quizzes have no fixed published dates; none of the three course calendars lists a separate midterm/final examination. Consult each instructional text's assessment map. Current priorities unchanged.

@@ -43,3 +43,6 @@ Original format: two lectures and one recitation weekly; short lecture quizzes; 
 
 ## Current position
 Session 3 open: Mackie recorded read; Schlesinger outstanding. Session 8 first paper not started. Supplemental pragmatics and intellectual independence studies are not official papers. See [current position](../../books/current-position.md) and [schoolwork](../../schoolwork/24.00/). Complete required readings, papers and revision; separately reconcile quizzes, recitations and presentation.
+
+## Edition II instructional companion
+[Full-semester instructional text](instructional-text.md) contains 25 numbered chapters, sequence rationale and assessment dependency map. It is original project instruction, not a recovered lecture transcript or learner achievement.  No distinct scheduled midterm or final exam appears in the published materials. Exact source coverage, prompt verification and chapter-level quality review remain open where noted.

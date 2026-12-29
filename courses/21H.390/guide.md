@@ -31,3 +31,6 @@ Weekly response about 500 words. Week 2 essay 750 words. Week 5 topic, bibliogra
 
 ## Current position and closure
 Week 1 incomplete, response outstanding. Prioritize it before Week 2. See [current position](../../books/current-position.md) and [schoolwork](../../schoolwork/21H.390/). Course closure requires all required readings, due writing, research milestones, final paper and documented discussion/presentation status.
+
+## Edition II instructional companion
+[Full-semester instructional text](instructional-text.md) contains 14 numbered chapters, sequence rationale and assessment dependency map. It is original project instruction, not a recovered lecture transcript or learner achievement.  No distinct scheduled midterm or final exam appears in the published materials. Exact source coverage, prompt verification and chapter-level quality review remain open where noted.
