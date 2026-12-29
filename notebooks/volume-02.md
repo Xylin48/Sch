@@ -91,3 +91,7 @@ See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous
 
 # Reading Fiction — Volume II, S3 and S4
 [Full reading and practice record](../schoolwork/21L.003/2026-12-28-volume-2-and-synthesis.md). Completed overall XVI–XXXI from Gutenberg, lines 1163–2060. S3 practice distinguishes a corrected specific suspicion from warranted criticism of actual behavior; S4 compares competing theses and selects the account of language, sincerity and narrative form. [Initial Essay 1 draft](../schoolwork/21L.003/2026-12-28-essay-1-initial-draft.md) is preserved; workshop, formatting, tutorial status and submission remain distinct.
+
+
+# Essay 1 workshop and Scott opening
+[Workshop](../schoolwork/21L.003/2026-12-28-essay-1-workshop.md) and [project submission](../homework/21L.003-2/essay-1.md) preserve the initial draft, revision evidence and limits. Added Mrs. Allen's sincere but ineffective speech as a contrast with strategic deception; clarified the final scene's indirect narration. [Scott notes](../schoolwork/21L.003/2026-12-28-highland-widow-1-2.md) distinguish the layered transmission of a story from authentication of its contents, and inherited expectations from current circumstances. Read I–II, next III.

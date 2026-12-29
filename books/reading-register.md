@@ -32,3 +32,7 @@ Exact history titles: see [source reconciliation](../schoolwork/21H.390/2026-12-
 
 ## Latest Austen coverage — 2026-12-28
 All 31 chapters of Northanger Abbey are now recorded read. [Volume II XVI–XXXI and S3–4 practice](../schoolwork/21L.003/2026-12-28-volume-2-and-synthesis.md) supersedes the previous continuation position; [Essay 1 initial draft](../schoolwork/21L.003/2026-12-28-essay-1-initial-draft.md) is not yet submitted. Gaddis and Schlesinger remain outstanding.
+
+
+## Scott continuation
+The Highland Widow, public-domain Gutenberg ebook 1828, frame ending and chapters I–II (lines 951–974, 977–1131) read. [Detailed reading record](../schoolwork/21L.003/2026-12-28-highland-widow-1-2.md). Chapters III–V and S6 practice outstanding; specified Penguin edition editorial apparatus not accessed.
