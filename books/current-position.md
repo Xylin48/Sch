@@ -48,3 +48,6 @@ Legitimate guidance is not restricted to assignments explicitly requiring peers.
 
 ### Extended intellectual independence reflection
 The [detailed entry](../schoolwork/24.00/2026-12-28-intellectual-independence.md) now preserves the initial eight sections and develops sections 9–17: recognition of unknowns, humility, future independence, targeted assistance, originality, transmission, freedom and responsibility, proposed tests, and recovery. Expansion was selected on substantive grounds, not a word quota. Outstanding empirical questions remain marked as such. Resume the existing curriculum; no course position changed.
+
+## Undergraduate planning
+See [provisional degree and workload plan](undergraduate-plan.md). Preserve all active courses; prioritize overdue assessment dependencies, rotate subjects, and phase in science core after readiness and workload review. Course 24-2 philosophy track is a leading candidate, not declared. Minor undecided. No course progress changed.
