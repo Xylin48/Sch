@@ -37,3 +37,6 @@ Latest records: [Volume II](../notebooks/volume-02.md), [VIII–IX verified](../
 
 ## Supplemental guided exercise and recording convention
 [Pragmatic meaning exercise](../schoolwork/24.00/2026-12-28-pragmatic-meaning.md) completed as guided practice; official course positions unchanged. Future study records should distinguish independent findings, assisted discoveries, reconsideration and integrated conclusions. Use concise evidence-based reasoning reconstructions, not private internal traces or transcripts. Preserve original attempts; do not retroactively claim independence. See synthesis section VIII and journal.
+
+### Notebook completeness convention
+The pragmatic meaning exercise now includes a self-contained extended study following the preserved original entry. Future notes should retain the question, relevant definitions, independent findings, assisted discoveries, explicit assumptions, alternative interpretations, examples and counterexamples, revision, cross-disciplinary connections, unresolved questions and exact evidence/assessment status. Write for later recovery without assuming the original conversational context will be available. Summaries are navigation aids, not substitutes for full notes. Preserve previous versions. Official course queue unchanged.

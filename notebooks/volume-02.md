@@ -36,3 +36,6 @@ Exact outstanding materials: John Lewis Gaddis, The Landscape of History: How Hi
 
 ## Supplemental philosophy exercise — pragmatic meaning
 See [full exercise record](../schoolwork/24.00/2026-12-28-pragmatic-meaning.md). Independent work distinguished grammatical force from social meaning; guided discussion revealed permission as endorsement of an existing intention or noninterference. My subsequent analysis separated these functions from actual authorization, identified counterexamples, and distinguished approval of current work from support for its continuation. The central methodological lesson is to investigate alternative meanings before settling on the first plausible interpretation. This was guided practice, not independent assessment or official course progress.
+
+### Extended study locator
+The [expanded exercise](../schoolwork/24.00/2026-12-28-pragmatic-meaning.md#extended-notebook-study-what-i-must-be-able-to-recover-from-this-exercise) is the canonical detailed notebook entry for this topic. It preserves the original and develops thirteen sections plus a recovery summary. Consult it rather than treating this short note as sufficient. New material is retrospective analysis after guidance, not original independent performance. The current reading sequence remains unchanged.
