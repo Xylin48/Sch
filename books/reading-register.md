@@ -44,3 +44,7 @@ The Highland Widow, all I–V in Gutenberg ebook 1828; III–V 1132–1501 and f
 
 ## Shelley begun
 Frankenstein, original 1818 edition, Gutenberg 41445. Preface, Letters I–IV, Volume I I–II read, lines 60–316. [Study record](../schoolwork/21L.003/2026-12-28-frankenstein-opening.md). Next III. Scott essay 2 submitted to project; history/philosophy access status unchanged.
+
+
+## Shelley continuation — 2026-12-30
+1818 Frankenstein, ebook 41445: Volume I III–V continuously read, 319–472. Prior preface, letters and I–II preserved. [Study notes](../schoolwork/21L.003/2026-12-30-frankenstein-volume-1-iii-v.md); next VI, heading 475. Schlesinger and Gaddis still outstanding on prior documented access evidence.

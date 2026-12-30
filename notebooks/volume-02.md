@@ -103,3 +103,7 @@ See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous
 
 # Essay 2 workshop and Shelley opening
 [Workshop](../schoolwork/21L.003/2026-12-28-essay-2-workshop.md) and [submission](../homework/21L.003-2/essay-2.md) refine the Scott argument around the prompt's wording and historically grounded grievance. [Opening study of Frankenstein](../schoolwork/21L.003/2026-12-28-frankenstein-opening.md) covers preface, four letters, and Volume I I–II of 1818 edition. Correction requires an intelligible replacement, not just a verdict against an earlier framework. Next chapter III.
+
+
+# Reading Fiction — Shelley I.III–V, 2026-12-30
+[Full developmental notes](../schoolwork/21L.003/2026-12-30-frankenstein-volume-1-iii-v.md) preserve the encounter order, source locators, qualifications and unresolved details. Victor's report of the eclipsed route to discovery (335) differs from his present deliberate withholding (338); do not infer a cause of an absence from the absence alone. Krempe's later recognized knowledge qualifies the earlier teaching contrast. Clerval can recognize a problem without identifying its cause; Elizabeth's letter supplies recipient-side evidence of incomplete communication. Seasonal imagery contrasts attention narrowed by a pursuit with recovered attention to surroundings. See synthesis XX and [Memory 003](../memory/003-reading-at-the-pace-of-understanding.md). S9 interim exercise, not closed; next VI.
