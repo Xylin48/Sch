@@ -56,3 +56,7 @@ Frankenstein, original 1818 edition, Gutenberg 41445. Preface, Letters I–IV, V
 
 ## Shelley Volume II complete — 2026-12-30
 1818 Gutenberg 41445, II.V–IX, 825–1071 continuously in overlapping windows. [Detailed II.V–IX study and S10 exercise](../schoolwork/21L.003/2026-12-30-frankenstein-volume-2-v-ix.md). I.IV 363–407 revisited for comparison. All Volume I and II now covered with earlier records. Next III.I, heading 1105; preview not credited. No history/philosophy access change.
+
+
+## Frankenstein complete — 2026-12-30
+1818 Gutenberg 41445 Volume III I–VII and Walton's concluding record, 1105–1639, continuously read in overlapping windows, ending at THE END; opening 66–97 and 173–204 revisited for structural comparison. [Volume III and S11 completion](../schoolwork/21L.003/2026-12-30-frankenstein-volume-3-and-closure.md). Combined with existing prior records, preface, four letters and all three volumes now recorded complete. No new full reread of Volumes I–II in this block. Next Typee S12 chapters 1–18, with earlier essay revision due. History/philosophy access status unchanged.

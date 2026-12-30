@@ -113,3 +113,13 @@ At the end of a meaningful work block, preserve initial work, exact reading cove
 The semester's administrative plan is ready for use. All three instructional sequences are present, sources are identified by official indexes, assessment due points and topic maps reconciled, and all known outstanding study obligations scheduled. This is not a certification of every instructional claim or availability of every future assigned reading, nor a waiver of history prerequisites. Source-dependent interpretations remain to be checked as part of actual lessons. Readiness for study does not imply course completion. Future STEM courses are not activated by this schedule. No degree or instructor grade is asserted.
 
 **Next study action:** History Week 1 outstanding readings and response, then philosophy S3 Schlesinger and literature S2 Austen XII and gaps. Continue from the [current position](current-position.md); no further general curriculum preparation is required before beginning those attainable tasks.
+
+
+## Current obligation reconciliation — 2026-12-30 (supersedes older status only)
+| Subject | Actual position | Next attainable action |
+|---|---|---|
+| History | W1 Gaddis assigned pp. 1–52 and response outstanding; prerequisite eligibility remains provisional | Renew targeted lawful access inquiry; do not fabricate reading or submit response as complete without required material |
+| Philosophy | S3 Schlesinger pp. 244–247 outstanding; Mackie, Paley and White recorded studied | Renew targeted access inquiry; then complete comparison before S8 paper 1 |
+| Reading Fiction | S1–11 project sequence through Frankenstein complete on recorded coverage and practice; Essays 1–2 project-submitted, no official grades | S12 mandatory revision of Essay 1 selected previously: recover actual instructions, preserve submission, revise and document; then Typee 1–18. Essay 3 actual prompt before draft, due S15 |
+
+See [Volume III and S11 completion](../schoolwork/21L.003/2026-12-30-frankenstein-volume-3-and-closure.md) and [current position](current-position.md). This block closed the literature reading and its practice and reconciled the journal/notes/synthesis cycle. No fresh resolution of the two other subjects' access blockers, no actual attendance or fabricated duration. Revisit them in subsequent rotation; do not indefinitely expand unrelated memory writing while scheduled work remains.

@@ -13,3 +13,7 @@ Source pages located 2026-12-26. No third-party PDFs or images have been copied 
 
 ## Other collections
 Future resources can span technology, art, writing, science, design, or any other topic. No requirement that a resource belong to an academic course.
+
+
+## R005 — Primary literature source
+[Mary Shelley, Frankenstein; or, The Modern Prometheus (1818), Project Gutenberg ebook 41445](https://www.gutenberg.org/cache/epub/41445/pg41445-images.html). Public-domain edition linked, not copied. Volume III and concluding frame retrieved 2026-12-30, lines 1105–1639 through the novel's end; opening passages 66–97 and 173–204 revisited. Earlier volumes have their own coverage records. [S11 study](../schoolwork/21L.003/2026-12-30-frankenstein-volume-3-and-closure.md) supplies detailed locators and analysis; [reading register](../books/reading-register.md) supplies cumulative coverage. No historical author-intention scholarship newly verified.
