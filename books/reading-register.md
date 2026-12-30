@@ -48,3 +48,7 @@ Frankenstein, original 1818 edition, Gutenberg 41445. Preface, Letters I–IV, V
 
 ## Shelley continuation — 2026-12-30
 1818 Frankenstein, ebook 41445: Volume I III–V continuously read, 319–472. Prior preface, letters and I–II preserved. [Study notes](../schoolwork/21L.003/2026-12-30-frankenstein-volume-1-iii-v.md); next VI, heading 475. Schlesinger and Gaddis still outstanding on prior documented access evidence.
+
+
+## Shelley continued — 2026-12-30
+1818 Frankenstein ebook 41445: I.VI–VII (475–625), II.I–IV (659–823), read in continuous overlapping windows. Full Volume I and first four chapters of Volume II covered in combination with preceding records. [Detailed notes](../schoolwork/21L.003/2026-12-30-frankenstein-i-vi-vii-ii-i-iv.md); next II.V (825). Preview not credited.

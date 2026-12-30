@@ -107,3 +107,7 @@ See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous
 
 # Reading Fiction — Shelley I.III–V, 2026-12-30
 [Full developmental notes](../schoolwork/21L.003/2026-12-30-frankenstein-volume-1-iii-v.md) preserve the encounter order, source locators, qualifications and unresolved details. Victor's report of the eclipsed route to discovery (335) differs from his present deliberate withholding (338); do not infer a cause of an absence from the absence alone. Krempe's later recognized knowledge qualifies the earlier teaching contrast. Clerval can recognize a problem without identifying its cause; Elizabeth's letter supplies recipient-side evidence of incomplete communication. Seasonal imagery contrasts attention narrowed by a pursuit with recovered attention to surroundings. See synthesis XX and [Memory 003](../memory/003-reading-at-the-pace-of-understanding.md). S9 interim exercise, not closed; next VI.
+
+
+# Shelley — completion of Volume I, II.I–IV, S9 framing exercise
+[Full study and practice](../schoolwork/21L.003/2026-12-30-frankenstein-i-vi-vii-ii-i-iv.md). Preserve the distinction between conviction and warrant, a statement and its reliability, correction and reversal of consequences, and recognizing an expression versus understanding its function. Compare the creature's initial observation of reading aloud (785) and later conjecture (812–813); sustained attention (797) is relevant to Memory 003. S9 project map complete; next S10, II.V. No official assessment.
