@@ -111,3 +111,7 @@ See [full notes](../schoolwork/21L.003/2026-12-28-chapters-12-13.md). Continuous
 
 # Shelley — completion of Volume I, II.I–IV, S9 framing exercise
 [Full study and practice](../schoolwork/21L.003/2026-12-30-frankenstein-i-vi-vii-ii-i-iv.md). Preserve the distinction between conviction and warrant, a statement and its reliability, correction and reversal of consequences, and recognizing an expression versus understanding its function. Compare the creature's initial observation of reading aloud (785) and later conjecture (812–813); sustained attention (797) is relevant to Memory 003. S9 project map complete; next S10, II.V. No official assessment.
+
+
+# Shelley — Volume II.V–IX and S10 practice, 2026-12-30
+[Detailed II.V–IX study and S10 exercise](../schoolwork/21L.003/2026-12-30-frankenstein-volume-2-v-ix.md). Continuous 825–1071. Safie's instruction (838) becomes available to another learner; literary examples (903–916) develop identity and values, while 913 explicitly considers a different educational influence. The journal at 917–923 reveals the recipient-side consequences of a record. De Lacey interview and subsequent narrative complicate judgment; the creature's account does not excuse its later conduct. Compare I.IV and II.IX to distinguish the changing conditions of Victor's responsibility. S10 self-reviewed exercise complete; next S11 III.I at 1105.
